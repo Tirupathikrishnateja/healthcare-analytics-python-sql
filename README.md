@@ -1,4 +1,4 @@
-# Healthcare Analytics Dashboard | Power BI
+# Healthcare Analytics Dashboard | Power BI | SQL | Python
 
 ## 📌 Project Overview
 
